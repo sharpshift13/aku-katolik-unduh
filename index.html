@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aku Katolik: aplikasi doa untuk Android</title>
+<meta name="description" content="Doa, novena, dan rosario terpandu untuk HP Android. Gratis, tanpa iklan, dan bisa dipakai tanpa internet. Bukan aplikasi resmi Gereja.">
+<meta property="og:title" content="Aku Katolik: teman belajar berdoa">
+<meta property="og:description" content="Doa, novena, dan rosario terpandu untuk HP Android. Gratis, tanpa iklan, tanpa internet.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sharpshift13.github.io/aku-katolik-unduh/">
+<meta property="og:image" content="https://sharpshift13.github.io/aku-katolik-unduh/gambar/pratinjau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#22418f">
+<link rel="icon" href="gambar/ikon.png">
+<style>
+:root {
+  color-scheme: light dark;
+  --latar: #f2f5fb; --kartu: #fff; --teks: #151f3d; --redup: #4c5675; --garis: #d3d9e8;
+  --utama: #22418f; --atas-utama: #fff; --tipis: #e4eaf8; --serif: Georgia, "Noto Serif", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --latar: #0d1430; --kartu: #18224d; --teks: #f3f0e6; --redup: #b7c0dd; --garis: #36427a;
+    --utama: #f0bf5c; --atas-utama: #1b1a10; --tipis: #222e63;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--latar); color: var(--teks); font: 400 19px/1.5 system-ui, sans-serif; overflow-wrap: break-word; }
+h1, h2, h3, p, ol, ul, figure { margin: 0; }
+h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 9vw, 3.4rem); }
+h2 { font-size: 1.7rem; }
+h3 { font-size: 1.1rem; }
+a { color: var(--utama); }
+:focus-visible { outline: 3px solid var(--utama); outline-offset: 3px; }
+.redup { color: var(--redup); }
+.kaca { height: clamp(110px, 20vw, 207px); background: #151f3d url(gambar/kaca.webp) center bottom / auto 100% repeat-x; }
+main { max-width: 1040px; margin: auto; padding: 28px 20px 56px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 56px; }
+section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; justify-items: start; }
+.awal p { max-width: 34em; }
+.unduh { display: inline-flex; align-items: center; justify-content: center; min-height: 64px; padding: 12px 32px; border-radius: 18px; background: var(--utama); color: var(--atas-utama); font-size: 1.15em; font-weight: 700; text-align: center; text-decoration: none; }
+.unduh:not([href]) { background: var(--tipis); color: var(--redup); }
+.layar { width: 100%; display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x proximity; padding: 4px 4px 14px; list-style: none; }
+.layar li { flex: none; width: min(62vw, 240px); scroll-snap-align: start; }
+.layar img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--garis); }
+.layar p { margin-top: 10px; text-align: center; }
+.isi { width: 100%; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 22px 32px; }
+.isi li { border-top: 2px solid var(--garis); padding-top: 14px; }
+.langkah { max-width: 38em; padding-left: 1.5em; display: grid; gap: 14px; }
+.langkah li { padding-left: 6px; }
+.langkah li::marker { color: var(--utama); font-weight: 700; }
+.jujur { width: 100%; background: var(--tipis); border-radius: 22px; padding: 24px 22px; }
+.jujur p { max-width: 38em; }
+.tanya { width: 100%; }
+details { width: 100%; border-bottom: 1px solid var(--garis); }
+summary { padding: 14px 0; min-height: 48px; font-weight: 600; cursor: pointer; }
+details p { padding: 0 0 18px; max-width: 38em; }
+@media (min-width: 720px) { h1 { max-width: 14em; } .jujur { padding: 34px; } }
+</style>
+</head>
+<body>
+<div class="kaca"></div>
+<main>
+  <section class="awal">
+    <h1>Aku Katolik, teman belajar berdoa</h1>
+    <p>Doa, novena, dan rosario yang dipandu langkah demi langkah di HP Android. Hurufnya bisa dibesarkan, jadi nyaman juga untuk orang tua.</p>
+    <!-- Isi data-repo dengan "akun/repositori" GitHub tempat APK dirilis. Berkasnya harus bernama aku-katolik.apk. -->
+    <a class="unduh" id="unduh" data-repo="sharpshift13/aku-katolik-unduh">Unduhan belum dibuka</a>
+    <p class="redup"><span id="versi"></span>Gratis, tanpa iklan. Untuk Android 7 ke atas.</p>
+    <p id="jumlah" hidden></p>
+  </section>
+
+  <section aria-labelledby="j-layar">
+    <h2 id="j-layar">Seperti ini isinya</h2>
+    <ul class="layar" tabindex="0" aria-labelledby="j-layar">
+      <li><img src="gambar/beranda.webp" width="585" height="1266" alt="Beranda dengan rosario hari ini dan ayat untuk dibaca"><p>Beranda</p></li>
+      <li><img src="gambar/rosario.webp" width="585" height="1266" alt="Rosario dengan gambar manik dan teks doanya"><p>Rosario terpandu</p></li>
+      <li><img src="gambar/novena.webp" width="585" height="1266" alt="Novena Santo Yudas Tadeus, tiga dari sembilan hari selesai"><p>Novena</p></li>
+      <li><img src="gambar/hitung.webp" width="585" height="1266" alt="Penghitung Bapa Kami 77 kali"><p>Bapa Kami 77 kali</p></li>
+      <li><img src="gambar/kalender.webp" width="585" height="1266" alt="Kalender doa bulan Februari"><p>Kalender doa</p></li>
+      <li><img src="gambar/ujud.webp" width="585" height="1266" alt="Daftar ujud doa"><p>Ujud doa</p></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Yang bisa kamu lakukan</h2>
+    <ul class="isi">
+      <li><h3>Berdoa rosario tanpa menghafal</h3><p>Setiap manik menampilkan doanya. Kalau berhenti di tengah, kamu bisa melanjutkan di hari yang sama.</p></li>
+      <li><h3>Mengikuti novena sembilan hari</h3><p>Ada delapan novena. Aplikasi mengingat kamu sudah sampai hari keberapa.</p></li>
+      <li><h3>Membaca tanpa menggulir</h3><p>Teks doa bisa berjalan sendiri dengan kecepatan yang kamu pilih.</p></li>
+      <li><h3>Diingatkan untuk berdoa</h3><p>Pengingat Malaikat Tuhan, novena yang sedang berjalan, dan jadwal novena.</p></li>
+      <li><h3>Mendoakan orang lain</h3><p>Tulis ujudmu, lalu lihat lagi saat berdoa.</p></li>
+      <li><h3>Mengenal masa liturgi</h3><p>Lihat masa, warna, dan hari besar di kalender.</p></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Cara memasang</h2>
+    <ol class="langkah">
+      <li>Ketuk tombol unduh di atas. Kalau halaman ini terbuka di dalam Threads atau WhatsApp dan unduhannya tidak jalan, buka lewat Chrome.</li>
+      <li>Buka berkas <b>aku-katolik.apk</b> dari pemberitahuan unduhan atau folder Download.</li>
+      <li>Android akan bertanya karena aplikasinya bukan dari Play Store. Izinkan browsermu memasang aplikasi, lalu kembali.</li>
+      <li>Ketuk <b>Instal</b>, lalu <b>Buka</b>.</li>
+    </ol>
+    <p>Setelah selesai, izin memasang aplikasi untuk browsermu boleh dimatikan lagi.</p>
+  </section>
+
+  <section class="jujur">
+    <h2>Ini bukan aplikasi resmi Gereja</h2>
+    <p>Aku membuatnya untuk belajar berdoa, dan untuk siapa pun yang juga mau belajar. Sebagian teks belum diperiksa pastor atau katekis, dan bagian itu diberi tanda di aplikasi.</p>
+    <p>Kalau ada doa yang keliru, tolong beri tahu lewat menu <b>Dukung</b> di aplikasi. Koreksimu sangat membantu.</p>
+  </section>
+
+  <section>
+    <h2>Pertanyaan</h2>
+    <div class="tanya">
+      <details><summary>Apakah dataku dikirim ke mana-mana?</summary><p>Tidak. Aplikasi ini tidak punya izin internet. Catatan doa, ujud, dan pengaturan hanya tersimpan di HP-mu, dan hilang kalau aplikasinya dihapus.</p></details>
+      <details><summary>Bagaimana cara memperbarui?</summary><p>Unduh versi baru dari halaman ini, lalu pasang di atas yang lama. Jangan hapus aplikasi lamanya, supaya catatan dan ujudmu tetap ada.</p></details>
+      <details><summary>Bisa untuk iPhone?</summary><p>Belum. Aplikasi ini hanya untuk Android.</p></details>
+      <details><summary>Boleh kubagikan?</summary><p>Boleh. Bagikan tautan halaman ini, bukan berkasnya, supaya temanmu selalu mendapat versi terbaru.</p></details>
+    </div>
+  </section>
+</main>
+<script>
+const tombol = document.getElementById('unduh');
+const repo = tombol.dataset.repo;
+if (repo) {
+  tombol.href = `https://github.com/${repo}/releases/latest/download/aku-katolik.apk`;
+  tombol.textContent = 'Unduh untuk Android';
+  // shortcut: hanya 100 rilis terakhir yang dihitung, tambah halaman berikutnya kalau rilisnya lebih banyak.
+  fetch(`https://api.github.com/repos/${repo}/releases?per_page=100`).then((r) => (r.ok ? r.json() : [])).then((rilis) => {
+    const apk = (r) => r.assets.filter((a) => a.name === 'aku-katolik.apk');
+    const jumlah = rilis.flatMap(apk).reduce((n, a) => n + a.download_count, 0);
+    const baru = rilis.find((r) => !r.draft && !r.prerelease && apk(r).length);
+    if (baru) document.getElementById('versi').textContent = `Versi ${baru.tag_name.replace(/^v/, '')}, ${Math.ceil(apk(baru)[0].size / 1024)} KB. `;
+    if (jumlah) Object.assign(document.getElementById('jumlah'), { hidden: false, textContent: `Sudah diunduh ${jumlah.toLocaleString('id-ID')} kali.` });
+  }).catch(() => { /* tanpa hitungan, tombol unduh tetap jalan */ });
+}
+</script>
+</body>
+</html>
