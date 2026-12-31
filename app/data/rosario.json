@@ -1,0 +1,149 @@
+[
+  {
+    "id": "gembira",
+    "nama": "Peristiwa Gembira",
+    "hari": [
+      1,
+      6
+    ],
+    "peristiwa": [
+      {
+        "judul": "Maria menerima kabar gembira dari Malaikat Gabriel",
+        "rujukan": "Lukas 1:26-38",
+        "renungan": "Maria tidak mengerti semuanya, tetapi ia percaya. Belajarlah berkata “ya” kepada Allah seperti Maria."
+      },
+      {
+        "judul": "Maria mengunjungi Elisabet, saudaranya",
+        "rujukan": "Lukas 1:39-45",
+        "renungan": "Maria bergegas datang untuk menolong. Pikirkan siapa yang hari ini membutuhkan kehadiranmu."
+      },
+      {
+        "judul": "Yesus dilahirkan di Betlehem",
+        "rujukan": "Lukas 2:1-7",
+        "renungan": "Allah datang sebagai bayi kecil di tempat yang sederhana. Sambutlah Dia di rumah dan hatimu."
+      },
+      {
+        "judul": "Yesus dipersembahkan di Bait Allah",
+        "rujukan": "Lukas 2:22-40",
+        "renungan": "Maria dan Yosef mempersembahkan Anak mereka kepada Allah. Serahkanlah keluargamu kepada-Nya."
+      },
+      {
+        "judul": "Yesus ditemukan di Bait Allah",
+        "rujukan": "Lukas 2:41-52",
+        "renungan": "Setelah mencari dengan cemas, Maria dan Yosef menemukan Yesus. Carilah Dia saat hatimu gelisah."
+      }
+    ],
+    "sumber": "Rosarium Virginis Mariae (2002). Renungan ditulis untuk aplikasi ini.",
+    "diperiksa": false
+  },
+  {
+    "id": "sedih",
+    "nama": "Peristiwa Sedih",
+    "hari": [
+      2,
+      5
+    ],
+    "peristiwa": [
+      {
+        "judul": "Yesus berdoa di Taman Getsemani",
+        "rujukan": "Lukas 22:39-46",
+        "renungan": "Dalam ketakutan-Nya Yesus tetap berdoa. Bawalah juga ketakutanmu kepada Bapa."
+      },
+      {
+        "judul": "Yesus didera",
+        "rujukan": "Yohanes 19:1",
+        "renungan": "Yesus menanggung rasa sakit karena kasih. Ingatlah mereka yang sedang menderita."
+      },
+      {
+        "judul": "Yesus dimahkotai duri",
+        "rujukan": "Yohanes 19:2-3",
+        "renungan": "Yesus dihina, tetapi tidak membalas. Mohonlah hati yang sabar saat direndahkan."
+      },
+      {
+        "judul": "Yesus memanggul salib-Nya ke Kalvari",
+        "rujukan": "Lukas 23:26-32",
+        "renungan": "Simon membantu Yesus memikul salib. Bantulah orang lain memikul bebannya."
+      },
+      {
+        "judul": "Yesus wafat di salib",
+        "rujukan": "Lukas 23:44-49",
+        "renungan": "Yesus menyerahkan nyawa-Nya ke tangan Bapa. Diamlah sejenak dan bersyukur atas kasih-Nya."
+      }
+    ],
+    "sumber": "Rosarium Virginis Mariae (2002). Renungan ditulis untuk aplikasi ini.",
+    "diperiksa": false
+  },
+  {
+    "id": "terang",
+    "nama": "Peristiwa Terang",
+    "hari": [
+      4
+    ],
+    "peristiwa": [
+      {
+        "judul": "Yesus dibaptis di Sungai Yordan",
+        "rujukan": "Matius 3:13-17",
+        "renungan": "Bapa menyatakan Yesus sebagai Anak yang dikasihi-Nya. Ingatlah bahwa lewat baptisan kita pun menjadi anak Allah."
+      },
+      {
+        "judul": "Yesus menyatakan diri-Nya di pesta perkawinan di Kana",
+        "rujukan": "Yohanes 2:1-11",
+        "renungan": "Maria melihat kekurangan dan menyampaikannya kepada Yesus. Lakukanlah apa yang dikatakan Yesus kepadamu."
+      },
+      {
+        "judul": "Yesus mewartakan Kerajaan Allah dan menyerukan pertobatan",
+        "rujukan": "Markus 1:14-15",
+        "renungan": "Yesus mengajak semua orang berbalik kepada Allah. Pilihlah satu hal yang ingin kamu perbaiki."
+      },
+      {
+        "judul": "Yesus menampakkan kemuliaan-Nya",
+        "rujukan": "Matius 17:1-8",
+        "renungan": "Para murid melihat wajah Yesus bercahaya. Dengarkanlah Dia, juga saat jalan terasa berat."
+      },
+      {
+        "judul": "Yesus menetapkan Ekaristi",
+        "rujukan": "Matius 26:26-29",
+        "renungan": "Yesus memberikan diri-Nya dalam rupa roti dan anggur. Syukurilah Ekaristi yang boleh kita rayakan."
+      }
+    ],
+    "sumber": "Rosarium Virginis Mariae (2002). Renungan ditulis untuk aplikasi ini.",
+    "diperiksa": false
+  },
+  {
+    "id": "mulia",
+    "nama": "Peristiwa Mulia",
+    "hari": [
+      0,
+      3
+    ],
+    "peristiwa": [
+      {
+        "judul": "Yesus bangkit dari antara orang mati",
+        "rujukan": "Matius 28:1-10",
+        "renungan": "Makam telah kosong dan maut dikalahkan. Biarkan harapan Paskah menguatkanmu."
+      },
+      {
+        "judul": "Yesus naik ke surga",
+        "rujukan": "Kisah Para Rasul 1:6-11",
+        "renungan": "Yesus kembali kepada Bapa dan mengutus para murid menjadi saksi. Jadilah saksi-Nya di tempatmu."
+      },
+      {
+        "judul": "Roh Kudus turun atas para rasul",
+        "rujukan": "Kisah Para Rasul 2:1-13",
+        "renungan": "Roh Kudus mengubah para murid yang takut menjadi berani. Mohonlah keberanian yang sama."
+      },
+      {
+        "judul": "Maria diangkat ke surga",
+        "rujukan": "1 Korintus 15:20-23",
+        "renungan": "Maria ikut menikmati kemenangan Kristus dengan jiwa dan raganya. Arahkanlah hidupmu ke surga."
+      },
+      {
+        "judul": "Maria dimahkotai di surga",
+        "rujukan": "Wahyu 12:1",
+        "renungan": "Hamba Tuhan yang rendah hati ditinggikan oleh Allah. Mohonlah doa Bunda Maria untuk keluargamu."
+      }
+    ],
+    "sumber": "Rosarium Virginis Mariae (2002). Renungan ditulis untuk aplikasi ini.",
+    "diperiksa": false
+  }
+]

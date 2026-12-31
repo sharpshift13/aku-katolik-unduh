@@ -1,0 +1,537 @@
+[
+  {
+    "id": "tanda-salib",
+    "judul": "Tanda Salib",
+    "kategori": "dasar",
+    "cara": "Pakai tangan kanan. Sentuh dahi saat menyebut Bapa, dada saat menyebut Putra, lalu bahu kiri dan bahu kanan saat menyebut Roh Kudus.",
+    "teks": [
+      "Dalam nama Bapa,\ndan Putra,\ndan Roh Kudus.\nAmin."
+    ],
+    "sumber": "Paroki Katedral Kristus Raja Purwokerto: https://www.katedral-pwt.or.id/tetap-berdiri/",
+    "diperiksa": true
+  },
+  {
+    "id": "bapa-kami",
+    "judul": "Bapa Kami",
+    "kategori": "dasar",
+    "teks": [
+      "Bapa kami yang ada di surga,\ndimuliakanlah nama-Mu,\ndatanglah kerajaan-Mu,\njadilah kehendak-Mu\ndi atas bumi seperti di dalam surga.",
+      "Berilah kami rezeki pada hari ini,\ndan ampunilah kesalahan kami,\nseperti kami pun mengampuni\nyang bersalah kepada kami.",
+      "Dan janganlah masukkan kami\nke dalam pencobaan,\ntetapi bebaskanlah kami\ndari yang jahat.\nAmin."
+    ],
+    "sumber": "Keuskupan Purwokerto: https://keuskupanpurwokerto.id/doa-bapa-kami-katolik/",
+    "diperiksa": true
+  },
+  {
+    "id": "bapa-kami-77",
+    "judul": "Bapa Kami 77 kali",
+    "kategori": "dasar",
+    "cara": "Tekan Mulai, lalu tekan tombol angka yang besar setiap selesai satu Bapa Kami. HP yang mendukung bergetar tiap hitungan, lebih kuat tiap 11 kali. Kamu boleh berhenti kapan saja, dan hitungannya tersimpan. Banyak orang mendoakannya sembilan hari berturut-turut untuk satu ujud.",
+    "teks": [
+      "Ini devosi umat, bukan doa resmi liturgi. Angkanya mengingatkan pada Matius 18:22, saat Yesus mengajar Petrus untuk mengampuni tanpa batas.",
+      "Urutannya:\n1. Tanda Salib\n2. Tuhan, kasihanilah kami\n3. Aku Percaya\n4. Sebutkan permohonanmu\n5. Bapa Kami, 77 kali\n6. Kemuliaan\n7. Tanda Salib",
+      "Angka 77 bukan jimat, dan doa ini bukan jaminan permohonan terkabul. Doakan dengan hati, jangan terburu-buru, dan ampunilah orang yang bersalah kepadamu."
+    ],
+    "sumber": "Kata-kata pembuka mengikuti lembar doa Bapa Kami 77 kali yang dipakai umat. Urutan yang lazim di Indonesia: https://tirto.id/teks-doa-77x-bapa-kami-dan-permohonan-cara-dan-jam-berapa-hjLG dan https://m.kumparan.com/berita-hari-ini/bacaan-doa-bapa-kami-77-kali-dan-maknanya-260oQnwN2Zf. Penjelasan ditulis untuk aplikasi ini.",
+    "diperiksa": false
+  },
+  {
+    "id": "salam-maria",
+    "judul": "Salam Maria",
+    "kategori": "dasar",
+    "teks": [
+      "Salam Maria, penuh rahmat,\nTuhan sertamu,\nterpujilah engkau di antara wanita,\ndan terpujilah buah tubuhmu, Yesus.",
+      "Santa Maria, bunda Allah,\ndoakanlah kami yang berdosa ini,\nsekarang dan waktu kami mati.\nAmin."
+    ],
+    "sumber": "Keuskupan Purwokerto: https://keuskupanpurwokerto.id/doa-rosario/",
+    "diperiksa": true
+  },
+  {
+    "id": "kemuliaan",
+    "judul": "Kemuliaan",
+    "kategori": "dasar",
+    "teks": [
+      "Kemuliaan kepada Bapa\ndan Putra dan Roh Kudus,\nseperti pada permulaan,\nsekarang, selalu,\ndan sepanjang segala abad.\nAmin."
+    ],
+    "sumber": "Keuskupan Purwokerto: https://keuskupanpurwokerto.id/doa-rosario/",
+    "diperiksa": true
+  },
+  {
+    "id": "aku-percaya",
+    "judul": "Aku Percaya",
+    "kategori": "dasar",
+    "teks": [
+      "Aku percaya akan Allah,\nBapa yang mahakuasa,\npencipta langit dan bumi;",
+      "dan akan Yesus Kristus,\nPutra-Nya yang tunggal, Tuhan kita,\nyang dikandung dari Roh Kudus,\ndilahirkan oleh Perawan Maria;",
+      "yang menderita sengsara\ndalam pemerintahan Pontius Pilatus,\ndisalibkan, wafat, dan dimakamkan;",
+      "yang turun ke tempat penantian,\npada hari ketiga bangkit\ndari antara orang mati;",
+      "yang naik ke surga,\nduduk di sebelah kanan\nAllah Bapa yang mahakuasa;\ndari situ Ia akan datang\nmengadili orang hidup dan mati.",
+      "Aku percaya akan Roh Kudus,\nGereja Katolik yang kudus,\npersekutuan para kudus,\npengampunan dosa,\nkebangkitan badan,\nkehidupan kekal.\nAmin."
+    ],
+    "sumber": "Keuskupan Purwokerto: https://keuskupanpurwokerto.id/doa-rosario/",
+    "diperiksa": true
+  },
+  {
+    "id": "doa-tobat",
+    "judul": "Doa Tobat",
+    "kategori": "dasar",
+    "cara": "Ingat dulu dengan jujur apa yang ingin kausesali. Doa ini juga dipakai saat Sakramen Tobat.",
+    "teks": [
+      "Allah yang maharahim,\naku menyesal atas dosa-dosaku.",
+      "Aku sungguh patut Engkau hukum,\nterutama karena aku telah tidak setia\nkepada Engkau yang maha pengasih\ndan mahabaik bagiku.",
+      "Aku benci akan segala dosaku,\ndan berjanji dengan pertolongan rahmat-Mu\nhendak memperbaiki hidupku\ndan tidak akan berbuat dosa lagi.",
+      "Allah yang mahamurah,\nampunilah aku, orang berdosa.\nAmin."
+    ],
+    "sumber": "Paroki Katedral Kristus Raja Purwokerto: https://www.katedral-pwt.or.id/doa-tobat/",
+    "diperiksa": true
+  },
+  {
+    "id": "terpujilah",
+    "judul": "Terpujilah",
+    "kategori": "dasar",
+    "teks": [
+      "Terpujilah nama Yesus, Maria, dan Yosef,\nsekarang dan selama-lamanya.\nAmin."
+    ],
+    "sumber": "Keuskupan Purwokerto: https://keuskupanpurwokerto.id/doa-rosario/",
+    "diperiksa": true
+  },
+  {
+    "id": "doa-fatima",
+    "judul": "Doa Fatima",
+    "kategori": "maria",
+    "teks": [
+      "Ya Yesus yang baik,\nampunilah dosa-dosa kami.\nSelamatkanlah kami dari api neraka,\ndan hantarkanlah jiwa-jiwa ke dalam surga,\nterutama mereka yang sangat membutuhkan kerahiman-Mu.\nAmin."
+    ],
+    "sumber": "Paroki Katedral Kristus Raja Purwokerto: https://www.katedral-pwt.or.id/doa-rosario/",
+    "diperiksa": true
+  },
+  {
+    "id": "salam-ya-ratu",
+    "judul": "Salam ya Ratu",
+    "kategori": "maria",
+    "teks": [
+      "Salam, ya Ratu,\nBunda yang berbelas kasih,\nhidup, hiburan, dan harapan kami.",
+      "Kami semua memanjatkan permohonan,\nkami amat susah, mengeluh, mengesah\ndalam lembah duka ini.",
+      "Ya Bunda, ya pelindung kami,\nlimpahkanlah kasih sayangmu\nkepada kami.",
+      "Dan Yesus, Putramu yang terpuji itu,\nsemoga kautunjukkan kepada kami.\nO Ratu, O Ibu, O Maria,\nBunda Kristus.",
+      "Doakanlah kami, ya Santa Bunda Allah,\nsupaya kami dapat menikmati janji Kristus.\nAmin."
+    ],
+    "sumber": "Paroki Katedral Kristus Raja Purwokerto: https://www.katedral-pwt.or.id/salam-ya-ratu/. Seruan penutup: Paroki St. Albertus Agung Jetis.",
+    "diperiksa": true
+  },
+  {
+    "id": "malaikat-tuhan",
+    "judul": "Malaikat Tuhan (Angelus)",
+    "kategori": "harian",
+    "cara": "Didoakan pagi, siang, dan petang (biasanya pukul 06.00, 12.00, dan 18.00). Pada Masa Paskah diganti dengan Ratu Surga.",
+    "teks": [
+      "Maria diberi kabar oleh malaikat Tuhan,\nbahwa ia akan mengandung dari Roh Kudus.",
+      "Salam Maria, penuh rahmat, Tuhan sertamu, terpujilah engkau di antara wanita, dan terpujilah buah tubuhmu, Yesus. Santa Maria, bunda Allah, doakanlah kami yang berdosa ini, sekarang dan waktu kami mati. Amin.",
+      "Aku ini hamba Tuhan,\nterjadilah padaku menurut perkataanmu.",
+      "Salam Maria, penuh rahmat, Tuhan sertamu, terpujilah engkau di antara wanita, dan terpujilah buah tubuhmu, Yesus. Santa Maria, bunda Allah, doakanlah kami yang berdosa ini, sekarang dan waktu kami mati. Amin.",
+      "Sabda sudah menjadi daging,\ndan tinggal di antara kita.",
+      "Salam Maria, penuh rahmat, Tuhan sertamu, terpujilah engkau di antara wanita, dan terpujilah buah tubuhmu, Yesus. Santa Maria, bunda Allah, doakanlah kami yang berdosa ini, sekarang dan waktu kami mati. Amin.",
+      "Doakanlah kami, ya Santa Bunda Allah,\nsupaya kami dapat menikmati janji Kristus.",
+      "Ya Allah, karena kabar malaikat\nkami mengetahui bahwa Yesus Kristus Putra-Mu\nmenjadi manusia;\ncurahkanlah rahmat-Mu ke dalam hati kami,\nsupaya karena sengsara dan salib-Nya,\nkami dibawa kepada kebangkitan yang mulia.\nSebab Dialah Tuhan, pengantara kami.\nAmin."
+    ],
+    "sumber": "Paroki St. Albertus Agung Jetis: https://parokijetis.com/doa-angelus-doa-malaikat-tuhan-puji-syukur-no-15/",
+    "diperiksa": true
+  },
+  {
+    "id": "ratu-surga",
+    "judul": "Ratu Surga",
+    "kategori": "harian",
+    "cara": "Didoakan pada Masa Paskah, dari Minggu Paskah sampai Pentakosta, sebagai ganti doa Malaikat Tuhan.",
+    "teks": [
+      "Ratu Surga bersukacitalah, alleluya,\nsebab Ia yang sudi kaukandung, alleluya,\ntelah bangkit seperti disabdakan-Nya, alleluya!\nDoakanlah kami pada Allah, alleluya!",
+      "Bersukacita dan bergembiralah,\nPerawan Maria, alleluya,\nsebab Tuhan sungguh telah bangkit, alleluya!",
+      "Ya Allah, Engkau telah menggembirakan dunia\ndengan kebangkitan Putra-Mu,\nTuhan kami Yesus Kristus.\nKami mohon, perkenankanlah kami bersukacita\ndalam kehidupan kekal\nbersama Bunda-Nya, Perawan Maria.\nDemi Kristus, pengantara kami.\nAmin."
+    ],
+    "sumber": "Paroki St. Albertus Agung Jetis: https://parokijetis.com/doa-angelus-doa-malaikat-tuhan-puji-syukur-no-15/",
+    "diperiksa": true
+  },
+  {
+    "id": "koronka",
+    "judul": "Koronka Kerahiman Ilahi",
+    "kategori": "dasar",
+    "cara": "Memakai manik rosario biasa. Biasanya didoakan pukul 15.00, saat mengenang wafat Yesus, tetapi boleh kapan saja. Ketuk Mulai per manik supaya setiap doanya dipandu.",
+    "teks": [
+      "Koronka adalah doa memohon kerahiman Allah bagi kita dan seluruh dunia. Doa ini berasal dari Santa Faustina Kowalska di Polandia pada tahun 1935.",
+      "Urutannya:\n1. Doa pembuka, bila didoakan pukul 15.00\n2. Bapa Kami, Salam Maria, Aku Percaya\n3. Manik besar: Bapa yang Kekal\n4. Sepuluh manik kecil: Demi Sengsara Yesus\n5. Ulangi nomor 3 dan 4 sampai lima kali\n6. Allah yang Kudus, tiga kali\n7. Doa penutup"
+    ],
+    "sumber": "Gereja Hati Kudus Tuhan Yesus Simo: https://simo.kas.or.id/renungan/2025/doa-koronka-kerahiman-ilahi. Dicocokkan dengan Paroki St. Albertus Agung Jetis: https://parokijetis.com/doa-koronka-seruan-kepada-kerahiman-ilahi. Doa pembuka dan penutup: diterjemahkan untuk aplikasi ini dari bahasa Polandia, Buku Harian Santa Faustina no. 187, 950, dan 1319, jadi kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "koronka-pembuka",
+    "judul": "Doa Pembuka",
+    "kategori": "dasar",
+    "bagianDari": "koronka",
+    "teks": [
+      "Ya Yesus, Engkau telah wafat,\ntetapi mata air kehidupan memancar bagi jiwa-jiwa,\ndan samudra kerahiman terbuka\nbagi seluruh dunia.",
+      "Ya mata air kehidupan,\nkerahiman Allah yang tak terduga dalamnya,\nrangkullah seluruh dunia\ndan limpahkanlah diri-Mu atas kami.",
+      "Ya Darah dan Air,\nyang memancar dari Hati Yesus yang Mahakudus\nsebagai mata air kerahiman bagi kami,\nEngkaulah andalanku."
+    ],
+    "sumber": "Diterjemahkan untuk aplikasi ini dari bahasa Polandia, Buku Harian Santa Faustina no. 1319 dan 187. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "koronka-besar",
+    "judul": "Bapa yang Kekal",
+    "kategori": "dasar",
+    "bagianDari": "koronka",
+    "teks": [
+      "Bapa yang kekal,\nkupersembahkan kepada-Mu\nTubuh dan Darah, Jiwa dan Keallahan\nPutra-Mu yang terkasih,\nTuhan kami Yesus Kristus,\nsebagai pendamaian untuk dosa kami\ndan dosa seluruh dunia."
+    ],
+    "sumber": "Gereja Hati Kudus Tuhan Yesus Simo: https://simo.kas.or.id/renungan/2025/doa-koronka-kerahiman-ilahi. Dicocokkan dengan Paroki St. Albertus Agung Jetis: https://parokijetis.com/doa-koronka-seruan-kepada-kerahiman-ilahi",
+    "diperiksa": true
+  },
+  {
+    "id": "koronka-kecil",
+    "judul": "Demi Sengsara Yesus",
+    "kategori": "dasar",
+    "bagianDari": "koronka",
+    "teks": [
+      "Demi sengsara Yesus yang pedih,\ntunjukkanlah belas kasih-Mu\nkepada kami dan seluruh dunia."
+    ],
+    "sumber": "Gereja Hati Kudus Tuhan Yesus Simo: https://simo.kas.or.id/renungan/2025/doa-koronka-kerahiman-ilahi. Dicocokkan dengan Paroki St. Albertus Agung Jetis: https://parokijetis.com/doa-koronka-seruan-kepada-kerahiman-ilahi",
+    "diperiksa": true
+  },
+  {
+    "id": "koronka-penutup",
+    "judul": "Allah yang Kudus",
+    "kategori": "dasar",
+    "bagianDari": "koronka",
+    "teks": [
+      "Allah yang Kudus,\nKudus dan berkuasa,\nKudus dan kekal,\nkasihanilah kami\ndan seluruh dunia."
+    ],
+    "sumber": "Gereja Hati Kudus Tuhan Yesus Simo: https://simo.kas.or.id/renungan/2025/doa-koronka-kerahiman-ilahi. Dicocokkan dengan Paroki St. Albertus Agung Jetis: https://parokijetis.com/doa-koronka-seruan-kepada-kerahiman-ilahi",
+    "diperiksa": true
+  },
+  {
+    "id": "koronka-akhir",
+    "judul": "Doa Penutup",
+    "kategori": "dasar",
+    "bagianDari": "koronka",
+    "teks": [
+      "Yesus, Raja Kerahiman Ilahi,\nEngkaulah andalanku.",
+      "Allah yang kekal,\nkerahiman-Mu tak terduga dalamnya,\ndan kekayaan belas kasih-Mu tak pernah habis.\nPandanglah kami dengan murah hati,\ndan lipatgandakanlah kerahiman-Mu\ndi dalam diri kami,",
+      "supaya di saat-saat yang berat\nkami tidak putus asa dan tidak patah semangat,\ntetapi dengan penuh kepercayaan\nberserah kepada kehendak-Mu yang kudus,\nyang adalah kasih dan kerahiman itu sendiri.\nAmin."
+    ],
+    "sumber": "Diterjemahkan untuk aplikasi ini dari bahasa Polandia, Buku Harian Santa Faustina no. 950. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "doa-pagi",
+    "judul": "Doa Pagi (Persembahan Pagi)",
+    "kategori": "harian",
+    "cara": "Didoakan sesudah bangun, sebelum memulai pekerjaan. Awali dan akhiri dengan Tanda Salib.",
+    "teks": [
+      "Ya Yesus, melalui Hati Maria yang Tak Bernoda, aku mempersembahkan kepada-Mu doa, pekerjaan, sukacita, dan penderitaanku hari ini, dalam persatuan dengan Kurban Misa di seluruh dunia.",
+      "Aku mempersembahkannya untuk semua ujud Hati-Mu yang Mahakudus, sebagai silih atas dosa-dosaku, bagi ujud semua keluarga dan sahabatku, dan terutama bagi ujud Bapa Suci. Amin."
+    ],
+    "sumber": "Persembahan pagi dari Kerasulan Doa, François-Xavier Gautrelet, S.J. (1844). Diterjemahkan untuk aplikasi ini: https://usccb.org/prayers/morning-offering. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "doa-malam",
+    "judul": "Doa Malam",
+    "kategori": "harian",
+    "cara": "Sebelum tidur, ingatlah hari ini sejenak: bersyukurlah atas yang baik dan sesalilah yang salah. Doa Tobat boleh didoakan lebih dulu.",
+    "teks": [
+      "Kunjungilah rumah ini, ya Tuhan, dan jauhkanlah semua jerat musuh dari dalamnya. Semoga para malaikat-Mu yang kudus tinggal di sini dan menjaga kami dalam damai, dan semoga berkat-Mu selalu menyertai kami. Demi Kristus, Tuhan kami. Amin.",
+      "Malaikat Allah, engkau pelindungku. Kasih Allah telah mempercayakan aku kepadamu. Terangilah, jagalah, tuntunlah, dan bimbinglah aku malam ini. Amin."
+    ],
+    "sumber": "Doa penutup Ibadat Penutup (Visita, quaesumus, Domine) dan doa kepada malaikat pelindung (Angele Dei), diterjemahkan untuk aplikasi ini dari bahasa Latin: https://cooperatores-veritatis.org/2016/01/01/le-preghiere-dei-cristiani. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "sebelum-makan",
+    "judul": "Doa Sebelum Makan",
+    "kategori": "harian",
+    "cara": "Awali dan akhiri dengan Tanda Salib.",
+    "teks": [
+      "Berkatilah kami, ya Tuhan, dan berkatilah makanan ini, pemberian-Mu yang akan kami terima dari kemurahan-Mu. Demi Kristus, Tuhan kami. Amin."
+    ],
+    "sumber": "Doa makan Latin (Benedic, Domine, nos), diterjemahkan untuk aplikasi ini: http://thesacredheart.com/latpray.htm. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "sesudah-makan",
+    "judul": "Doa Sesudah Makan",
+    "kategori": "harian",
+    "cara": "Awali dan akhiri dengan Tanda Salib.",
+    "teks": [
+      "Kami bersyukur kepada-Mu, ya Allah yang Mahakuasa, atas semua kebaikan-Mu. Engkau hidup dan berkuasa sepanjang segala masa. Amin.",
+      "Semoga jiwa umat beriman yang telah meninggal beristirahat dalam damai karena belas kasih Allah. Amin."
+    ],
+    "sumber": "Doa makan Latin (Agimus tibi gratias), diterjemahkan untuk aplikasi ini: https://naorcc.org/tyreasury-of-prayers. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "ingatlah",
+    "judul": "Ingatlah, ya Perawan Maria (Memorare)",
+    "kategori": "maria",
+    "cara": "Untuk saat cemas, takut, atau sangat membutuhkan pertolongan. Kalau yang kamu cari adalah pengampunan, doakan Doa Tobat.",
+    "teks": [
+      "Ingatlah, ya Perawan Maria yang amat pengasih, belum pernah terdengar bahwa seseorang yang lari berlindung kepadamu, memohon pertolonganmu, atau meminta doamu, engkau tinggalkan.",
+      "Dengan kepercayaan itu aku bergegas kepadamu, ya Perawan segala perawan, ya Bundaku. Kepadamu aku datang, dan di hadapanmu aku berdiri sebagai orang berdosa yang menyesal.",
+      "Ya Bunda Sang Sabda, janganlah menolak permohonanku, tetapi dengarkanlah dengan rela dan kabulkanlah. Amin."
+    ],
+    "sumber": "Memorare, doa Latin yang dikenal sejak abad ke-15, diterjemahkan untuk aplikasi ini: https://preces-latinae.org/thesaurus/BVM/Memorare.html. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "litani-maria",
+    "judul": "Litani Santa Perawan Maria (Litani Loreto)",
+    "kategori": "maria",
+    "cara": "Pemimpin menyebut gelarnya, umat menjawab “doakanlah kami”. Kalau berdoa sendiri, ucapkan keduanya.",
+    "teks": [
+      "Tuhan, kasihanilah kami.\nKristus, kasihanilah kami.\nTuhan, kasihanilah kami.",
+      "Kristus, dengarkanlah kami.\nKristus, kabulkanlah doa kami.",
+      "Allah Bapa di surga, kasihanilah kami.\nAllah Putra, Penebus dunia, kasihanilah kami.\nAllah Roh Kudus, kasihanilah kami.\nAllah Tritunggal Mahakudus, kasihanilah kami.",
+      "Santa Maria, doakanlah kami.\nSanta Bunda Allah, doakanlah kami.\nSanta Perawan segala perawan, doakanlah kami.",
+      "Bunda Kristus, doakanlah kami.\nBunda Gereja, doakanlah kami.\nBunda belas kasih, doakanlah kami.\nBunda rahmat ilahi, doakanlah kami.\nBunda harapan, doakanlah kami.\nBunda yang amat murni, doakanlah kami.\nBunda yang amat suci, doakanlah kami.\nBunda yang tetap perawan, doakanlah kami.\nBunda yang tak bercela, doakanlah kami.\nBunda yang patut dicintai, doakanlah kami.\nBunda yang mengagumkan, doakanlah kami.\nBunda penasihat yang baik, doakanlah kami.\nBunda Sang Pencipta, doakanlah kami.\nBunda Sang Penyelamat, doakanlah kami.",
+      "Perawan yang amat bijaksana, doakanlah kami.\nPerawan yang patut dihormati, doakanlah kami.\nPerawan yang patut dipuji, doakanlah kami.\nPerawan yang berkuasa, doakanlah kami.\nPerawan yang murah hati, doakanlah kami.\nPerawan yang setia, doakanlah kami.",
+      "Cermin keadilan, doakanlah kami.\nTakhta kebijaksanaan, doakanlah kami.\nSumber sukacita kami, doakanlah kami.\nBejana rohani, doakanlah kami.\nBejana yang patut dihormati, doakanlah kami.\nBejana kebaktian yang istimewa, doakanlah kami.\nMawar yang gaib, doakanlah kami.\nMenara Daud, doakanlah kami.\nMenara gading, doakanlah kami.\nRumah kencana, doakanlah kami.\nTabut Perjanjian, doakanlah kami.\nPintu surga, doakanlah kami.\nBintang fajar, doakanlah kami.",
+      "Kesembuhan orang sakit, doakanlah kami.\nPerlindungan orang berdosa, doakanlah kami.\nPelipur para perantau, doakanlah kami.\nPenghibur orang yang berduka, doakanlah kami.\nPertolongan orang Kristen, doakanlah kami.",
+      "Ratu para malaikat, doakanlah kami.\nRatu para bapa bangsa, doakanlah kami.\nRatu para nabi, doakanlah kami.\nRatu para rasul, doakanlah kami.\nRatu para martir, doakanlah kami.\nRatu para pengaku iman, doakanlah kami.\nRatu para perawan, doakanlah kami.\nRatu semua orang kudus, doakanlah kami.\nRatu yang dikandung tanpa dosa asal, doakanlah kami.\nRatu yang diangkat ke surga, doakanlah kami.\nRatu rosario yang amat suci, doakanlah kami.\nRatu keluarga, doakanlah kami.\nRatu damai, doakanlah kami.",
+      "Anak Domba Allah, yang menghapus dosa dunia, sayangilah kami, ya Tuhan.\nAnak Domba Allah, yang menghapus dosa dunia, kabulkanlah doa kami, ya Tuhan.\nAnak Domba Allah, yang menghapus dosa dunia, kasihanilah kami.",
+      "Doakanlah kami, ya Santa Bunda Allah,\nsupaya kami layak menerima janji-janji Kristus.",
+      "Marilah berdoa. Ya Tuhan Allah, anugerahilah kami, hamba-hamba-Mu, kesehatan jiwa dan raga yang tetap. Semoga berkat doa Santa Maria yang mulia, yang selalu perawan, kami dibebaskan dari kesedihan masa kini dan menikmati sukacita abadi. Demi Kristus, Tuhan kami. Amin."
+    ],
+    "sumber": "Litani Loreto, diterjemahkan untuk aplikasi ini dari bahasa Latin: https://preces-latinae.org/thesaurus/BVM/Loreto.html. Dicocokkan dengan urutan di situs Vatikan, termasuk tiga gelar yang ditambahkan Paus Fransiskus pada tahun 2020. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib",
+    "judul": "Jalan Salib",
+    "kategori": "dasar",
+    "cara": "Biasanya didoakan pada hari Jumat selama Masa Prapaskah dan pada Jumat Agung, tetapi boleh kapan saja. Bisa di gereja, bisa juga di rumah di depan salib. Ketuk Mulai per perhentian supaya setiap langkahnya dipandu.",
+    "teks": [
+      "Jalan Salib adalah doa sambil mengikuti perjalanan Yesus menuju salib dalam empat belas perhentian. Renungan dan doanya dari Santo Alfonsus Maria de Liguori.",
+      "Di setiap perhentian:\n1. Seruan “Kami menyembah Dikau”\n2. Renungan singkat, lalu hening\n3. Doa\n4. Bapa Kami, Salam Maria, Kemuliaan",
+      "Beberapa perhentian, yaitu tiga kali Yesus jatuh, perjumpaan dengan ibu-Nya, dan Veronika, berasal dari tradisi dan tidak diceritakan langsung di Injil."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu. Seruan dan susunan perhentian mengikuti yang lazim di Indonesia: https://doadoakatolik.com/jalan-salib. Doa penutup diterjemahkan dari doa Latin Respice, quaesumus, Domine. Rujukan Kitab Suci dipilih untuk aplikasi ini.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-pembuka",
+    "judul": "Doa Pembuka",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Ya Tuhan Yesus Kristus, dengan kasih yang tak terbatas Engkau menempuh jalan ini untuk mati bagiku. Aku telah berkali-kali berdosa, tetapi aku sungguh menyesal karena aku mengasihi-Mu. Ampunilah aku, ya Allahku. Aku mau mengasihi-Mu seumur hidupku."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-1",
+    "judul": "1. Yesus dijatuhi hukuman mati",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: sesudah didera dan dimahkotai duri, Yesus dijatuhi hukuman mati di salib oleh Pilatus, padahal Ia tidak bersalah.\n(Markus 15:15)",
+      "Ya Yesus yang kusembah, bukan Pilatus, melainkan dosa-dosaku yang menghukum Engkau. Demi jasa perjalanan-Mu yang penuh duka ini, dampingilah jiwaku dalam perjalanan menuju keabadian. Aku mengasihi-Mu lebih daripada diriku sendiri. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-2",
+    "judul": "2. Yesus memanggul salib",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: sambil berjalan dengan salib di bahu-Nya, Yesus memikirkan kita, dan mempersembahkan kepada Bapa kematian yang akan ditanggung-Nya bagi kita.\n(Yohanes 19:17)",
+      "Ya Yesus yang terkasih, aku menerima semua penderitaan yang harus kutanggung sampai akhir hidupku. Demi semua yang Kautanggung saat memanggul salib, tolonglah aku memikul salibku dengan damai dan berserah. Aku mengasihi-Mu, ya Yesus, kasihku. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-3",
+    "judul": "3. Yesus jatuh yang pertama kali",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: Yesus kehilangan banyak darah karena didera dan dimahkotai duri. Ia begitu lemah sampai hampir tidak sanggup berjalan, tetapi beban berat itu tetap harus dipikul-Nya. Prajurit memukuli-Nya, dan Ia jatuh di bawah salib.\n(Yesaya 53:4-5)",
+      "Ya Yesus yang terkasih, bukan beratnya salib, melainkan beratnya dosa-dosaku yang membuat-Mu menderita. Demi jasa kejatuhan-Mu yang pertama ini, lindungilah aku supaya tidak jatuh ke dalam dosa berat. Aku mengasihi-Mu, ya Yesusku, dengan segenap hatiku. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-4",
+    "judul": "4. Yesus berjumpa dengan ibu-Nya",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: di jalan ke Kalvari, Putra berjumpa dengan ibu-Nya. Yesus dan Maria saling memandang, dan pandangan itu melukai dua hati yang saling mengasihi dengan begitu mesra.\n(Lukas 2:34-35)",
+      "Ya Yesus yang amat pengasih, demi duka-Mu dalam perjumpaan ini, berilah aku kasih yang tulus kepada ibu-Mu yang amat suci. Dan engkau, Ratuku yang berdukacita, doakanlah aku supaya selalu mengenang sengsara Putramu dengan penuh kasih. Aku mengasihi-Mu, ya Yesus, kasihku, melebihi segala sesuatu. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-5",
+    "judul": "5. Yesus ditolong Simon dari Kirene",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: Yesus begitu lemah dan letih, sampai di setiap langkah Ia seakan-akan hendak menghembuskan napas terakhir. Karena takut Ia mati di jalan, mereka memaksa Simon dari Kirene memikul salib di belakang-Nya.\n(Lukas 23:26)",
+      "Ya Yesus yang terkasih, aku tidak mau menolak salib. Aku menerimanya dan memeluknya. Secara khusus aku menerima kematian yang disediakan bagiku, dengan segala deritanya. Kupersatukan kematianku dengan kematian-Mu, dan kupersembahkan kepada-Mu. Engkau wafat karena mengasihi aku, dan aku mau mati karena mengasihi-Mu. Tolonglah aku dengan rahmat-Mu. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-6",
+    "judul": "6. Veronika mengusap wajah Yesus",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah belas kasih Veronika. Melihat Yesus menderita, dengan wajah penuh keringat dan darah, ia memberikan kain kerudungnya. Yesus mengusap wajah-Nya, dan pada kain itu tertinggal gambar wajah-Nya yang kudus.\n(Yesaya 53:2-3)",
+      "Ya Yesus yang terkasih, dahulu wajah-Mu elok, tetapi kini rusak oleh luka dan darah. Jiwaku pun dahulu indah ketika menerima rahmat-Mu dalam Baptisan, tetapi dosa-dosaku telah merusaknya. Hanya Engkau, Penebusku, yang dapat memulihkan keindahannya. Lakukanlah itu demi jasa sengsara-Mu. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-7",
+    "judul": "7. Yesus jatuh yang kedua kali",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: saat Yesus jatuh lagi di bawah salib, semua luka di kepala dan tubuh-Nya terasa pedih kembali.\n(Yesaya 53:6)",
+      "Ya Yesus yang amat lembut, betapa sering Engkau mengampuni aku, dan betapa sering aku jatuh lagi. Demi jasa kejatuhan-Mu yang kedua ini, berilah aku rahmat untuk bertekun dalam kasih-Mu sampai mati. Dalam setiap godaan, semoga aku selalu lari kepada-Mu. Aku mengasihi-Mu, ya Yesus, dengan segenap hatiku. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-8",
+    "judul": "8. Yesus menghibur perempuan-perempuan Yerusalem",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: perempuan-perempuan itu menangis karena kasihan melihat Yesus berjalan dengan tubuh berlumuran darah. Tetapi Yesus meminta mereka tidak menangisi Dia, melainkan menangisi diri mereka dan anak-anak mereka.\n(Lukas 23:27-28)",
+      "Ya Yesus yang penuh duka, aku menangisi dosa-dosaku, karena hukuman yang patut kuterima, dan terlebih lagi karena dosaku mendukakan Engkau yang begitu mengasihi aku. Kasih-Mulah, lebih daripada takut akan neraka, yang membuat aku menangis. Ya Yesusku, aku mengasihi-Mu lebih daripada diriku sendiri. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-9",
+    "judul": "9. Yesus jatuh yang ketiga kali",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: Yesus jatuh untuk ketiga kalinya. Ia sudah sangat lemah, tetapi para algojo dengan kejam memaksa-Nya berjalan lebih cepat, padahal Ia hampir tidak dapat melangkah.\n(Filipi 2:7-8)",
+      "Ya Yesus yang dihina, demi kelemahan yang Kautanggung di jalan ke Kalvari, berilah aku kekuatan untuk mengalahkan rasa takut akan penilaian orang dan semua keinginan jahat yang membuat aku menyia-nyiakan persahabatan-Mu. Aku mengasihi-Mu, ya Yesus, kasihku, dengan segenap hatiku. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-10",
+    "judul": "10. Pakaian Yesus ditanggalkan",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: para algojo merenggut pakaian Yesus dengan kasar. Kain yang melekat pada luka-luka-Nya ikut mengoyakkan kulit-Nya. Pandanglah Penyelamatmu dengan belas kasihan.\n(Yohanes 19:23-24)",
+      "Ya Yesus yang tak bersalah, demi siksaan yang Kautanggung ketika pakaian-Mu direnggut, tolonglah aku menanggalkan keterikatan pada hal-hal dunia, supaya seluruh kasihku tertuju kepada-Mu, yang begitu layak dikasihi. Aku mengasihi-Mu, ya Yesus, dengan segenap hatiku. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-11",
+    "judul": "11. Yesus dipaku pada salib",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: Yesus dibaringkan di atas salib. Ia merentangkan tangan-Nya dan mempersembahkan hidup-Nya kepada Bapa demi keselamatan kita. Tangan dan kaki-Nya dipaku, lalu salib itu ditegakkan, dan Ia dibiarkan menderita sampai mati.\n(Lukas 23:33-34)",
+      "Ya Yesus yang dihinakan, pakukanlah hatiku pada salib-Mu, supaya hatiku tinggal di sana untuk mengasihi-Mu dan tidak pernah meninggalkan-Mu lagi. Aku mengasihi-Mu lebih daripada diriku sendiri. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-12",
+    "judul": "12. Yesus wafat di salib",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: sesudah tiga jam menderita di salib, Yesus menyerahkan diri pada beratnya tubuh-Nya, menundukkan kepala, dan wafat. Berlututlah dan heninglah sejenak.\n(Lukas 23:44-46)",
+      "Ya Yesus yang wafat bagiku, dengan khidmat kucium salib tempat Engkau mati karena mengasihi aku. Karena dosaku, aku patut mati dengan buruk, tetapi kematian-Mu adalah harapanku. Demi jasa wafat-Mu, berilah aku rahmat untuk mati sambil memeluk kaki-Mu dan menyala dalam kasih kepada-Mu. Ke dalam tangan-Mu kuserahkan jiwaku. Aku mengasihi-Mu dengan segenap hatiku. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-13",
+    "judul": "13. Yesus diturunkan dari salib",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: sesudah Tuhan wafat, dua murid-Nya, Yusuf dan Nikodemus, menurunkan-Nya dari salib dan membaringkan-Nya di pangkuan ibu-Nya yang berduka. Maria menerima-Nya dengan kasih yang tak terkatakan dan mendekap-Nya.\n(Yohanes 19:38-39)",
+      "Ya Bunda yang berdukacita, demi kasihmu kepada Putramu, terimalah aku sebagai hambamu dan doakanlah aku. Dan Engkau, Penebusku, karena Engkau telah wafat bagiku, izinkanlah aku mengasihi-Mu. Hanya Engkau yang kuinginkan, tidak ada yang lain. Aku mengasihi-Mu, ya Yesus, kasihku. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-14",
+    "judul": "14. Yesus dimakamkan",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Kami menyembah Dikau, ya Tuhan, dan bersyukur kepada-Mu,\nsebab dengan salib suci-Mu Engkau telah menebus dunia.",
+      "Renungkanlah: para murid membawa jenazah Yesus untuk dimakamkan, dan ibu-Nya yang kudus menyertai mereka. Lalu makam itu ditutup, dan semua orang pulang.\n(Matius 27:59-60)",
+      "Ya Yesus yang dimakamkan, kucium batu yang menutup makam-Mu. Tetapi pada hari ketiga Engkau bangkit dengan mulia. Demi kebangkitan-Mu, bangkitkanlah aku dengan mulia pada akhir zaman, supaya aku bersatu dengan-Mu di surga, memuji dan mengasihi-Mu selamanya. Aku mengasihi-Mu, ya Yesus. Aku menyesal telah menyakiti hati-Mu. Jangan biarkan aku menyakiti hati-Mu lagi. Semoga aku selalu mengasihi-Mu, lalu perbuatlah atas diriku menurut kehendak-Mu.",
+      "Kasihanilah kami, ya Tuhan, kasihanilah kami.\nAllah, ampunilah kami orang berdosa."
+    ],
+    "sumber": "Santo Alfonsus Maria de Liguori, Jalan Salib (abad ke-18). Diterjemahkan untuk aplikasi ini melalui versi bahasa Inggris: https://iamjesus.net/wp-content/uploads/2023/01/Stations-of-the-Cross.pdf. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  },
+  {
+    "id": "jalan-salib-penutup",
+    "judul": "Doa Penutup",
+    "kategori": "dasar",
+    "bagianDari": "jalan-salib",
+    "teks": [
+      "Ya Tuhan, pandanglah keluarga-Mu ini. Bagi merekalah Tuhan kami Yesus Kristus rela diserahkan ke tangan orang jahat dan menanggung siksa salib. Ia hidup dan berkuasa sepanjang segala masa. Amin."
+    ],
+    "sumber": "Doa Latin Respice, quaesumus, Domine, super hanc familiam tuam, dari ibadat Pekan Suci. Diterjemahkan untuk aplikasi ini. Kata-katanya bisa berbeda dari versi parokimu.",
+    "diperiksa": false
+  }
+]
